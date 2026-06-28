@@ -1,3 +1,8 @@
+# Download and start docker
+# Create below file
+# run > docker compose up -d
+# run > docker compose ps
+# run > docker compose logs // Should see database system is ready to accept connections
 services:
   db:
     container_name: postgres-spring-boot
