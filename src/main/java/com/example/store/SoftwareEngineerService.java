@@ -17,4 +17,8 @@ public class SoftwareEngineerService {
         //Always map to a DTO & never return Entity
         return softwareEngineerRepository.findAll();
     }
+
+    public void insertSoftwareEngineer(SoftwareEngineer softwareEngineer) {
+        softwareEngineerRepository.save(softwareEngineer);
+    }
 }
